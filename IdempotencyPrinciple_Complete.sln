@@ -1,0 +1,39 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "IdempotencyPrinciple-CSharp", "IdempotencyPrinciple-CSharp", "{BC52D3EC-CAB6-025A-4C33-29724821747D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "IdempotencyFramework", "IdempotencyFramework", "{5AA81526-5119-C4A0-D0AB-20E0E5CA5836}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IdempotencyFramework.Core", "IdempotencyPrinciple-CSharp\IdempotencyFramework\Core\IdempotencyFramework.Core.csproj", "{ADD75FCD-019D-2EA7-FAFA-2DC58D2873D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IdempotencyFramework.Storage", "IdempotencyPrinciple-CSharp\IdempotencyFramework\Storage\IdempotencyFramework.Storage.csproj", "{9D5FE887-7BA8-3C3C-DAC7-CCCEDC5C7BA6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADD75FCD-019D-2EA7-FAFA-2DC58D2873D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADD75FCD-019D-2EA7-FAFA-2DC58D2873D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADD75FCD-019D-2EA7-FAFA-2DC58D2873D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADD75FCD-019D-2EA7-FAFA-2DC58D2873D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D5FE887-7BA8-3C3C-DAC7-CCCEDC5C7BA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D5FE887-7BA8-3C3C-DAC7-CCCEDC5C7BA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D5FE887-7BA8-3C3C-DAC7-CCCEDC5C7BA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D5FE887-7BA8-3C3C-DAC7-CCCEDC5C7BA6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5AA81526-5119-C4A0-D0AB-20E0E5CA5836} = {BC52D3EC-CAB6-025A-4C33-29724821747D}
+		{ADD75FCD-019D-2EA7-FAFA-2DC58D2873D6} = {5AA81526-5119-C4A0-D0AB-20E0E5CA5836}
+		{9D5FE887-7BA8-3C3C-DAC7-CCCEDC5C7BA6} = {5AA81526-5119-C4A0-D0AB-20E0E5CA5836}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8AA00044-463F-4182-B469-6E744CB6D180}
+	EndGlobalSection
+EndGlobal
